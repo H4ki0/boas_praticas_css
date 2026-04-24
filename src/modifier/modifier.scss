@@ -1,0 +1,7 @@
+@use '../styles/color';
+
+.em--destaque {
+    border: 2px solid color.$corBordaDestaque;
+    padding: 8px;
+    background-color: color.$corFundoDestaque;
+}

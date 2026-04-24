@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["../../src/reset/reset.scss","../../src/layout/products.scss","../../src/elements/elements.scss","../../src/styles/color.scss","../../src/modifier/modifier.scss"],"names":[],"mappings":"AAAA;EACI;EACA;EACA;;;ACHJ;EACI;EACA;EACA;EACA;EACA;EACA;;;ACFA;EACI;;AAGJ;EACI;EACA;;AAGJ;EACI,OCTY;;;ACHpB;EACI;EACA;EACA,kBDJe","file":"main.css"}
